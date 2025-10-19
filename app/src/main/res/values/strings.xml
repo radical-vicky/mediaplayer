@@ -1,0 +1,7 @@
+<resources>
+    <string name="content_description_album_art">Album art</string>
+    <string name="content_description_favorite_button">Favorite button</string>
+    <string name="app_name">Media Player</string>
+
+    <!-- Add other strings as needed -->
+</resources>
